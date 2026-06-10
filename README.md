@@ -1,6 +1,6 @@
 # Find New Permissions
 
-A GUI-based PowerShell automation tool designed to streamline Active Directory administration by comparing the security group memberships of two individual users. 
+A GUI-based PowerShell automation tool designed to streamline Active Directory administration by comparing the security group memberships of two individual users.
 
 Built with Windows Forms, the application highlights access discrepancies and automatically exports unique permissions to separate tabs in an Excel spreadsheet for easy auditing.
 
@@ -16,7 +16,7 @@ Built with Windows Forms, the application highlights access discrepancies and au
 * **Microsoft Excel** installed (uses the `Excel.Application` COM object)
 
 ## Usage
-1. Open Git Bash or a PowerShell console and run the script.
+1. Execute the script in a PowerShell console.
 2. Enter the target account identifiers into the **First Username** and **Second Username** fields.
-3. Click **Compare**. 
+3. Click **Compare**.
 4. Find your generated audit report saved on your desktop as `AD_Group_Comparison.xlsx`.
